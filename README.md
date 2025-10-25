@@ -1,0 +1,1 @@
+# nextjs-encrypt-glass-app
